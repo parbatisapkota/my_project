@@ -1,0 +1,17 @@
+Ignore all log files,
+*.log
+
+Ignore node modules folder,
+node_modules/
+
+Ignore environment variables,
+.env
+
+Ignore macOS system files,
+.DS_Store
+
+Ignore all log files except important.log,
+*.log
+!important.log
+
+
